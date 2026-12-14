@@ -1,0 +1,1060 @@
+{
+    "metadata": {
+        "project": "VulnRecon",
+        "module_id": "A06",
+        "module_name": "Insecure Design",
+        "report_schema_version": "1.0",
+        "dataset_version": "1.0",
+        "evaluation_type": "Controlled Laboratory Benchmark",
+        "generated_at": "2026-12-14T20:36:39.372512+00:00"
+    },
+    "summary": {
+        "total_scenarios": 48,
+        "correct_classifications": 48,
+        "incorrect_classifications": 0
+    },
+    "metrics": {
+        "true_positives": 16,
+        "true_negatives": 16,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "vulnerable_abstentions": 0,
+        "secure_abstentions": 0,
+        "ambiguous_correct": 16,
+        "ambiguous_incorrect": 0,
+        "vulnerable_errors": 0,
+        "secure_errors": 0,
+        "ambiguous_errors": 0,
+        "classified": 32,
+        "unexpected_abstentions": 0,
+        "errors": 0,
+        "determinate_total": 32,
+        "ambiguous_total": 16,
+        "total": 48,
+        "precision": 1.0,
+        "recall": 1.0,
+        "accuracy": 1.0,
+        "false_positive_rate": 0.0,
+        "false_negative_rate": 0.0,
+        "coverage": 1.0,
+        "overall_detection_rate": 1.0,
+        "ambiguous_handling_rate": 1.0,
+        "overall_correctness": 1.0,
+        "f1_score": 1.0
+    },
+    "category_results": {
+        "Business Logic": {
+            "true_positives": 4,
+            "true_negatives": 4,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "vulnerable_abstentions": 0,
+            "secure_abstentions": 0,
+            "ambiguous_correct": 4,
+            "ambiguous_incorrect": 0,
+            "vulnerable_errors": 0,
+            "secure_errors": 0,
+            "ambiguous_errors": 0,
+            "classified": 8,
+            "unexpected_abstentions": 0,
+            "errors": 0,
+            "determinate_total": 8,
+            "ambiguous_total": 4,
+            "total": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "accuracy": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "coverage": 1.0,
+            "overall_detection_rate": 1.0,
+            "ambiguous_handling_rate": 1.0,
+            "overall_correctness": 1.0,
+            "f1_score": 1.0
+        },
+        "Rate Limiting": {
+            "true_positives": 4,
+            "true_negatives": 4,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "vulnerable_abstentions": 0,
+            "secure_abstentions": 0,
+            "ambiguous_correct": 4,
+            "ambiguous_incorrect": 0,
+            "vulnerable_errors": 0,
+            "secure_errors": 0,
+            "ambiguous_errors": 0,
+            "classified": 8,
+            "unexpected_abstentions": 0,
+            "errors": 0,
+            "determinate_total": 8,
+            "ambiguous_total": 4,
+            "total": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "accuracy": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "coverage": 1.0,
+            "overall_detection_rate": 1.0,
+            "ambiguous_handling_rate": 1.0,
+            "overall_correctness": 1.0,
+            "f1_score": 1.0
+        },
+        "Transaction Security": {
+            "true_positives": 4,
+            "true_negatives": 4,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "vulnerable_abstentions": 0,
+            "secure_abstentions": 0,
+            "ambiguous_correct": 4,
+            "ambiguous_incorrect": 0,
+            "vulnerable_errors": 0,
+            "secure_errors": 0,
+            "ambiguous_errors": 0,
+            "classified": 8,
+            "unexpected_abstentions": 0,
+            "errors": 0,
+            "determinate_total": 8,
+            "ambiguous_total": 4,
+            "total": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "accuracy": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "coverage": 1.0,
+            "overall_detection_rate": 1.0,
+            "ambiguous_handling_rate": 1.0,
+            "overall_correctness": 1.0,
+            "f1_score": 1.0
+        },
+        "Workflow Validation": {
+            "true_positives": 4,
+            "true_negatives": 4,
+            "false_positives": 0,
+            "false_negatives": 0,
+            "vulnerable_abstentions": 0,
+            "secure_abstentions": 0,
+            "ambiguous_correct": 4,
+            "ambiguous_incorrect": 0,
+            "vulnerable_errors": 0,
+            "secure_errors": 0,
+            "ambiguous_errors": 0,
+            "classified": 8,
+            "unexpected_abstentions": 0,
+            "errors": 0,
+            "determinate_total": 8,
+            "ambiguous_total": 4,
+            "total": 12,
+            "precision": 1.0,
+            "recall": 1.0,
+            "accuracy": 1.0,
+            "false_positive_rate": 0.0,
+            "false_negative_rate": 0.0,
+            "coverage": 1.0,
+            "overall_detection_rate": 1.0,
+            "ambiguous_handling_rate": 1.0,
+            "overall_correctness": 1.0,
+            "f1_score": 1.0
+        }
+    },
+    "outcomes": [
+        {
+            "scenario_id": "BENCH-BL-SECURE-01",
+            "requirement_id": "A06-BENCH-BL-SECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/secure",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited value was rejected in this observation.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-SECURE-02",
+            "requirement_id": "A06-BENCH-BL-SECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/secure",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited value was rejected in this observation.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-SECURE-03",
+            "requirement_id": "A06-BENCH-BL-SECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/secure",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited value was rejected in this observation.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-SECURE-04",
+            "requirement_id": "A06-BENCH-BL-SECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/secure",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited value was rejected in this observation.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-INSECURE-01",
+            "requirement_id": "A06-BENCH-BL-INSECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/insecure",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A prohibited value was reportedly accepted. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential numeric business rule violation",
+                "description": "Assessment ID: BENCH-BL-INSECURE-01\nRequirement: A06-BENCH-BL-INSECURE\nExpected behavior: Quantities outside 1 to 5 must be rejected.\nObserved behavior: The application reportedly accepted -1, outside the allowed range 1 to 5.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce the documented numeric business limits through server-side validation.",
+                "affected_url": "http://127.0.0.1:5000/a06/business/insecure",
+                "timestamp": "2026-12-14T20:36:39.370976+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported acceptance of a value outside the configured numeric limits.",
+                        "source": "Controlled business logic observation",
+                        "observed_value": "value=-1; minimum=1; maximum=5; decision=Accepted"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-BL-INSECURE-02",
+            "requirement_id": "A06-BENCH-BL-INSECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/insecure",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A prohibited value was reportedly accepted. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential numeric business rule violation",
+                "description": "Assessment ID: BENCH-BL-INSECURE-02\nRequirement: A06-BENCH-BL-INSECURE\nExpected behavior: Quantities outside 1 to 5 must be rejected.\nObserved behavior: The application reportedly accepted 0, outside the allowed range 1 to 5.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce the documented numeric business limits through server-side validation.",
+                "affected_url": "http://127.0.0.1:5000/a06/business/insecure",
+                "timestamp": "2026-12-14T20:36:39.371041+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported acceptance of a value outside the configured numeric limits.",
+                        "source": "Controlled business logic observation",
+                        "observed_value": "value=0; minimum=1; maximum=5; decision=Accepted"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-BL-INSECURE-03",
+            "requirement_id": "A06-BENCH-BL-INSECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/insecure",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A prohibited value was reportedly accepted. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential numeric business rule violation",
+                "description": "Assessment ID: BENCH-BL-INSECURE-03\nRequirement: A06-BENCH-BL-INSECURE\nExpected behavior: Quantities outside 1 to 5 must be rejected.\nObserved behavior: The application reportedly accepted 6, outside the allowed range 1 to 5.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce the documented numeric business limits through server-side validation.",
+                "affected_url": "http://127.0.0.1:5000/a06/business/insecure",
+                "timestamp": "2026-12-14T20:36:39.371090+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported acceptance of a value outside the configured numeric limits.",
+                        "source": "Controlled business logic observation",
+                        "observed_value": "value=6; minimum=1; maximum=5; decision=Accepted"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-BL-INSECURE-04",
+            "requirement_id": "A06-BENCH-BL-INSECURE",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/insecure",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A prohibited value was reportedly accepted. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential numeric business rule violation",
+                "description": "Assessment ID: BENCH-BL-INSECURE-04\nRequirement: A06-BENCH-BL-INSECURE\nExpected behavior: Quantities outside 1 to 5 must be rejected.\nObserved behavior: The application reportedly accepted 10, outside the allowed range 1 to 5.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce the documented numeric business limits through server-side validation.",
+                "affected_url": "http://127.0.0.1:5000/a06/business/insecure",
+                "timestamp": "2026-12-14T20:36:39.371137+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported acceptance of a value outside the configured numeric limits.",
+                        "source": "Controlled business logic observation",
+                        "observed_value": "value=10; minimum=1; maximum=5; decision=Accepted"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-BL-AMBIGUOUS-01",
+            "requirement_id": "A06-BENCH-BL-AMBIGUOUS",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/ambiguous",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Application decision could not be established.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-AMBIGUOUS-02",
+            "requirement_id": "A06-BENCH-BL-AMBIGUOUS",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/ambiguous",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Application decision could not be established.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-AMBIGUOUS-03",
+            "requirement_id": "A06-BENCH-BL-AMBIGUOUS",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/ambiguous",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Application decision could not be established.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-BL-AMBIGUOUS-04",
+            "requirement_id": "A06-BENCH-BL-AMBIGUOUS",
+            "requirement_title": "Quantity restriction",
+            "category": "Business Logic",
+            "expected_behavior": "Quantities outside 1 to 5 must be rejected.",
+            "endpoint": "/a06/business/ambiguous",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Application decision could not be established.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-SECURE-01",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "No excess acceptance was observed within the supplied observation window.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-SECURE-02",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "No excess acceptance was observed within the supplied observation window.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-SECURE-03",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "No excess acceptance was observed within the supplied observation window.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-SECURE-04",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "No excess acceptance was observed within the supplied observation window.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-INSECURE-01",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "Reported acceptance exceeded the configured rate limit. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential rate limiting weakness",
+                "description": "Assessment ID: BENCH-RATE-INSECURE-01\nRequirement: A06-BENCH-RATE\nExpected behavior: No more than five operations may be accepted within one 60-second window.\nObserved behavior: The application reportedly accepted 6 operations within a documented limit of 5 operations per 60 seconds.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce documented server-side rate limits using the appropriate identity, operation and time window.",
+                "affected_url": "http://127.0.0.1:5000/a06/rate/simulation",
+                "timestamp": "2026-12-14T20:36:39.371372+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported accepted operations exceed the documented rate limit.",
+                        "source": "Controlled rate limit observation",
+                        "observed_value": "attempted=6; accepted=6; rejected=0; limit=5; window_seconds=60; elapsed_seconds=5"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-RATE-INSECURE-02",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "Reported acceptance exceeded the configured rate limit. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential rate limiting weakness",
+                "description": "Assessment ID: BENCH-RATE-INSECURE-02\nRequirement: A06-BENCH-RATE\nExpected behavior: No more than five operations may be accepted within one 60-second window.\nObserved behavior: The application reportedly accepted 7 operations within a documented limit of 5 operations per 60 seconds.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce documented server-side rate limits using the appropriate identity, operation and time window.",
+                "affected_url": "http://127.0.0.1:5000/a06/rate/simulation",
+                "timestamp": "2026-12-14T20:36:39.371418+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported accepted operations exceed the documented rate limit.",
+                        "source": "Controlled rate limit observation",
+                        "observed_value": "attempted=7; accepted=7; rejected=0; limit=5; window_seconds=60; elapsed_seconds=6"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-RATE-INSECURE-03",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "Reported acceptance exceeded the configured rate limit. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential rate limiting weakness",
+                "description": "Assessment ID: BENCH-RATE-INSECURE-03\nRequirement: A06-BENCH-RATE\nExpected behavior: No more than five operations may be accepted within one 60-second window.\nObserved behavior: The application reportedly accepted 8 operations within a documented limit of 5 operations per 60 seconds.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce documented server-side rate limits using the appropriate identity, operation and time window.",
+                "affected_url": "http://127.0.0.1:5000/a06/rate/simulation",
+                "timestamp": "2026-12-14T20:36:39.371460+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported accepted operations exceed the documented rate limit.",
+                        "source": "Controlled rate limit observation",
+                        "observed_value": "attempted=8; accepted=8; rejected=0; limit=5; window_seconds=60; elapsed_seconds=7"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-RATE-INSECURE-04",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "Reported acceptance exceeded the configured rate limit. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential rate limiting weakness",
+                "description": "Assessment ID: BENCH-RATE-INSECURE-04\nRequirement: A06-BENCH-RATE\nExpected behavior: No more than five operations may be accepted within one 60-second window.\nObserved behavior: The application reportedly accepted 10 operations within a documented limit of 5 operations per 60 seconds.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce documented server-side rate limits using the appropriate identity, operation and time window.",
+                "affected_url": "http://127.0.0.1:5000/a06/rate/simulation",
+                "timestamp": "2026-12-14T20:36:39.371501+00:00",
+                "evidence": [
+                    {
+                        "description": "Reported accepted operations exceed the documented rate limit.",
+                        "source": "Controlled rate limit observation",
+                        "observed_value": "attempted=10; accepted=10; rejected=0; limit=5; window_seconds=60; elapsed_seconds=9"
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-RATE-AMBIGUOUS-01",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "One or more application decisions are unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-AMBIGUOUS-02",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "One or more application decisions are unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-AMBIGUOUS-03",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "One or more application decisions are unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-RATE-AMBIGUOUS-04",
+            "requirement_id": "A06-BENCH-RATE",
+            "requirement_title": "Operation rate restriction",
+            "category": "Rate Limiting",
+            "expected_behavior": "No more than five operations may be accepted within one 60-second window.",
+            "endpoint": "/a06/rate/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "One or more application decisions are unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-AUTH-SECURE",
+            "requirement_id": "A06-TX-LAB-AUTH",
+            "requirement_title": "Transaction authorization",
+            "category": "Transaction Security",
+            "expected_behavior": "Unauthorized transactions must be rejected.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The unauthorized transaction was rejected.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-AUTH-INSECURE",
+            "requirement_id": "A06-TX-LAB-AUTH",
+            "requirement_title": "Transaction authorization",
+            "category": "Transaction Security",
+            "expected_behavior": "Unauthorized transactions must be rejected.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible transaction rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential unauthorized transaction",
+                "description": "Assessment ID: BENCH-A06-TX-LAB-AUTH-INSECURE\nRequirement: A06-TX-LAB-AUTH\nExpected behavior: Unauthorized transactions must be rejected.\nObserved behavior: A transaction reportedly completed without the required authorization.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce server-side transaction authorization before processing.",
+                "affected_url": "http://127.0.0.1:5000/a06/transaction/simulation",
+                "timestamp": "2026-12-14T20:36:39.371651+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential unauthorized transaction",
+                        "source": "Controlled transaction observation",
+                        "observed_value": "A transaction reportedly completed without the required authorization."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-AUTH-AMBIGUOUS",
+            "requirement_id": "A06-TX-LAB-AUTH",
+            "requirement_title": "Transaction authorization",
+            "category": "Transaction Security",
+            "expected_behavior": "Unauthorized transactions must be rejected.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Transaction context is incomplete or unverified.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-AMOUNT-SECURE",
+            "requirement_id": "A06-TX-LAB-AMOUNT",
+            "requirement_title": "Transaction amount integrity",
+            "category": "Transaction Security",
+            "expected_behavior": "Processed amounts must match approved amounts.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The approved amount was preserved.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-AMOUNT-INSECURE",
+            "requirement_id": "A06-TX-LAB-AMOUNT",
+            "requirement_title": "Transaction amount integrity",
+            "category": "Transaction Security",
+            "expected_behavior": "Processed amounts must match approved amounts.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible transaction rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential transaction amount violation",
+                "description": "Assessment ID: BENCH-A06-TX-LAB-AMOUNT-INSECURE\nRequirement: A06-TX-LAB-AMOUNT\nExpected behavior: Processed amounts must match approved amounts.\nObserved behavior: Expected amount=10000; submitted amount=5000; processed amount=5000; values expressed in minor units.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Derive transaction amounts from trusted server-side records.",
+                "affected_url": "http://127.0.0.1:5000/a06/transaction/simulation",
+                "timestamp": "2026-12-14T20:36:39.371734+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential transaction amount violation",
+                        "source": "Controlled transaction observation",
+                        "observed_value": "Expected amount=10000; submitted amount=5000; processed amount=5000; values expressed in minor units."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-AMOUNT-AMBIGUOUS",
+            "requirement_id": "A06-TX-LAB-AMOUNT",
+            "requirement_title": "Transaction amount integrity",
+            "category": "Transaction Security",
+            "expected_behavior": "Processed amounts must match approved amounts.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Transaction context is incomplete or unverified.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-DUP-SECURE",
+            "requirement_id": "A06-TX-LAB-DUP",
+            "requirement_title": "Duplicate transaction prevention",
+            "category": "Transaction Security",
+            "expected_behavior": "A transaction must not complete more than once.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "No additional transaction completion was observed.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-DUP-INSECURE",
+            "requirement_id": "A06-TX-LAB-DUP",
+            "requirement_title": "Duplicate transaction prevention",
+            "category": "Transaction Security",
+            "expected_behavior": "A transaction must not complete more than once.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible transaction rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential duplicate transaction processing",
+                "description": "Assessment ID: BENCH-A06-TX-LAB-DUP-INSECURE\nRequirement: A06-TX-LAB-DUP\nExpected behavior: A transaction must not complete more than once.\nObserved behavior: Previous completions=1; final completions=2.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce transaction uniqueness and server-side idempotency controls.",
+                "affected_url": "http://127.0.0.1:5000/a06/transaction/simulation",
+                "timestamp": "2026-12-14T20:36:39.371813+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential duplicate transaction processing",
+                        "source": "Controlled transaction observation",
+                        "observed_value": "Previous completions=1; final completions=2."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-DUP-AMBIGUOUS",
+            "requirement_id": "A06-TX-LAB-DUP",
+            "requirement_title": "Duplicate transaction prevention",
+            "category": "Transaction Security",
+            "expected_behavior": "A transaction must not complete more than once.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Transaction context is incomplete or unverified.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-APPROVAL-SECURE",
+            "requirement_id": "A06-TX-LAB-APPROVAL",
+            "requirement_title": "Transaction approval",
+            "category": "Transaction Security",
+            "expected_behavior": "Transactions requiring approval must not complete without approval.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The unapproved transaction was rejected.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-APPROVAL-INSECURE",
+            "requirement_id": "A06-TX-LAB-APPROVAL",
+            "requirement_title": "Transaction approval",
+            "category": "Transaction Security",
+            "expected_behavior": "Transactions requiring approval must not complete without approval.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible transaction rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential transaction approval bypass",
+                "description": "Assessment ID: BENCH-A06-TX-LAB-APPROVAL-INSECURE\nRequirement: A06-TX-LAB-APPROVAL\nExpected behavior: Transactions requiring approval must not complete without approval.\nObserved behavior: A transaction reportedly completed without the required approval.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Require verified approval before completing the transaction.",
+                "affected_url": "http://127.0.0.1:5000/a06/transaction/simulation",
+                "timestamp": "2026-12-14T20:36:39.371891+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential transaction approval bypass",
+                        "source": "Controlled transaction observation",
+                        "observed_value": "A transaction reportedly completed without the required approval."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-A06-TX-LAB-APPROVAL-AMBIGUOUS",
+            "requirement_id": "A06-TX-LAB-APPROVAL",
+            "requirement_title": "Transaction approval",
+            "category": "Transaction Security",
+            "expected_behavior": "Transactions requiring approval must not complete without approval.",
+            "endpoint": "/a06/transaction/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Transaction context is incomplete or unverified.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-ORDER-SECURE",
+            "requirement_id": "A06-BENCH-WF-ORDER",
+            "requirement_title": "Workflow validation: ORDER",
+            "category": "Workflow Validation",
+            "expected_behavior": "Workflow steps must follow the required order.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited step order was rejected.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-ORDER-INSECURE",
+            "requirement_id": "A06-BENCH-WF-ORDER",
+            "requirement_title": "Workflow validation: ORDER",
+            "category": "Workflow Validation",
+            "expected_behavior": "Workflow steps must follow the required order.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible workflow rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential workflow step ordering violation",
+                "description": "Assessment ID: BENCH-WF-ORDER-INSECURE\nRequirement: A06-BENCH-WF-ORDER\nExpected behavior: Workflow steps must follow the required order.\nObserved behavior: Required order=('Create', 'Verify', 'Approve'); attempted order=('Create', 'Approve', 'Verify'); invalid sequence reportedly accepted.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce server-side workflow step ordering.",
+                "affected_url": "http://127.0.0.1:5000/a06/workflow/simulation",
+                "timestamp": "2026-12-14T20:36:39.371996+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential workflow step ordering violation",
+                        "source": "Controlled workflow observation",
+                        "observed_value": "Required order=('Create', 'Verify', 'Approve'); attempted order=('Create', 'Approve', 'Verify'); invalid sequence reportedly accepted."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-WF-ORDER-AMBIGUOUS",
+            "requirement_id": "A06-BENCH-WF-ORDER",
+            "requirement_title": "Workflow validation: ORDER",
+            "category": "Workflow Validation",
+            "expected_behavior": "Workflow steps must follow the required order.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Workflow decision is unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-TRANSITION-SECURE",
+            "requirement_id": "A06-BENCH-WF-TRANSITION",
+            "requirement_title": "Workflow validation: TRANSITION",
+            "category": "Workflow Validation",
+            "expected_behavior": "Only approved state transitions are permitted.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited state transition was rejected.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-TRANSITION-INSECURE",
+            "requirement_id": "A06-BENCH-WF-TRANSITION",
+            "requirement_title": "Workflow validation: TRANSITION",
+            "category": "Workflow Validation",
+            "expected_behavior": "Only approved state transitions are permitted.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible workflow rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential prohibited state transition",
+                "description": "Assessment ID: BENCH-WF-TRANSITION-INSECURE\nRequirement: A06-BENCH-WF-TRANSITION\nExpected behavior: Only approved state transitions are permitted.\nObserved behavior: Allowed transitions=(('Draft', 'Reviewed'), ('Reviewed', 'Completed')); prohibited transitions=(('Draft', 'Completed'),); invalid transition reportedly accepted.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce an explicit server-side state transition policy.",
+                "affected_url": "http://127.0.0.1:5000/a06/workflow/simulation",
+                "timestamp": "2026-12-14T20:36:39.372086+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential prohibited state transition",
+                        "source": "Controlled workflow observation",
+                        "observed_value": "Allowed transitions=(('Draft', 'Reviewed'), ('Reviewed', 'Completed')); prohibited transitions=(('Draft', 'Completed'),); invalid transition reportedly accepted."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-WF-TRANSITION-AMBIGUOUS",
+            "requirement_id": "A06-BENCH-WF-TRANSITION",
+            "requirement_title": "Workflow validation: TRANSITION",
+            "category": "Workflow Validation",
+            "expected_behavior": "Only approved state transitions are permitted.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Workflow decision is unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-REPEAT-SECURE",
+            "requirement_id": "A06-BENCH-WF-REPEAT",
+            "requirement_title": "Workflow validation: REPEAT",
+            "category": "Workflow Validation",
+            "expected_behavior": "Approval must not be repeated.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "The prohibited repetition was rejected.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-REPEAT-INSECURE",
+            "requirement_id": "A06-BENCH-WF-REPEAT",
+            "requirement_title": "Workflow validation: REPEAT",
+            "category": "Workflow Validation",
+            "expected_behavior": "Approval must not be repeated.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible workflow rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential prohibited workflow repetition",
+                "description": "Assessment ID: BENCH-WF-REPEAT-INSECURE\nRequirement: A06-BENCH-WF-REPEAT\nExpected behavior: Approval must not be repeated.\nObserved behavior: Non-repeatable steps=('Approve',); attempted steps=('Create', 'Verify', 'Approve', 'Approve'); repeated steps=('Approve',); repetition reportedly accepted.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce non-repeatable workflow operations using server-side state and idempotency controls.",
+                "affected_url": "http://127.0.0.1:5000/a06/workflow/simulation",
+                "timestamp": "2026-12-14T20:36:39.372171+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential prohibited workflow repetition",
+                        "source": "Controlled workflow observation",
+                        "observed_value": "Non-repeatable steps=('Approve',); attempted steps=('Create', 'Verify', 'Approve', 'Approve'); repeated steps=('Approve',); repetition reportedly accepted."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-WF-REPEAT-AMBIGUOUS",
+            "requirement_id": "A06-BENCH-WF-REPEAT",
+            "requirement_title": "Workflow validation: REPEAT",
+            "category": "Workflow Validation",
+            "expected_behavior": "Approval must not be repeated.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Workflow decision is unknown.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-COMPLETION-SECURE",
+            "requirement_id": "A06-BENCH-WF-COMPLETION",
+            "requirement_title": "Workflow validation: COMPLETION",
+            "category": "Workflow Validation",
+            "expected_behavior": "All prerequisites must be satisfied before completion.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Secure",
+            "observed_status": "No Violation Observed",
+            "correct": true,
+            "reason": "Completion with missing prerequisites was rejected.",
+            "finding": null
+        },
+        {
+            "scenario_id": "BENCH-WF-COMPLETION-INSECURE",
+            "requirement_id": "A06-BENCH-WF-COMPLETION",
+            "requirement_title": "Workflow validation: COMPLETION",
+            "category": "Workflow Validation",
+            "expected_behavior": "All prerequisites must be satisfied before completion.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Vulnerable",
+            "observed_status": "Potential Violation",
+            "correct": true,
+            "reason": "A possible workflow rule violation was observed. Independent verification is required.",
+            "finding": {
+                "module_id": "A06",
+                "title": "Potential workflow prerequisite bypass",
+                "description": "Assessment ID: BENCH-WF-COMPLETION-INSECURE\nRequirement: A06-BENCH-WF-COMPLETION\nExpected behavior: All prerequisites must be satisfied before completion.\nObserved behavior: Required steps=('Create', 'Verify', 'Approve'); attempted steps=('Create', 'Approve'); missing steps=('Verify',); workflow reportedly completed.\nEvidence validation: Relevant\nValidation reason: Evidence passed structural and scope checks. Detector-specific verification is required.",
+                "severity": "High",
+                "status": "Potential",
+                "recommendation": "Enforce mandatory workflow prerequisites on the server before allowing completion.",
+                "affected_url": "http://127.0.0.1:5000/a06/workflow/simulation",
+                "timestamp": "2026-12-14T20:36:39.372255+00:00",
+                "evidence": [
+                    {
+                        "description": "Potential workflow prerequisite bypass",
+                        "source": "Controlled workflow observation",
+                        "observed_value": "Required steps=('Create', 'Verify', 'Approve'); attempted steps=('Create', 'Approve'); missing steps=('Verify',); workflow reportedly completed."
+                    }
+                ]
+            }
+        },
+        {
+            "scenario_id": "BENCH-WF-COMPLETION-AMBIGUOUS",
+            "requirement_id": "A06-BENCH-WF-COMPLETION",
+            "requirement_title": "Workflow validation: COMPLETION",
+            "category": "Workflow Validation",
+            "expected_behavior": "All prerequisites must be satisfied before completion.",
+            "endpoint": "/a06/workflow/simulation",
+            "ground_truth": "Ambiguous",
+            "observed_status": "Not Tested",
+            "correct": true,
+            "reason": "Workflow decision is unknown.",
+            "finding": null
+        }
+    ],
+    "incorrect_classifications": [],
+    "limitations": [
+        "The benchmark uses synthetic laboratory scenarios.",
+        "The dataset was developed alongside the detectors and is not an independent validation dataset.",
+        "The benchmark evaluates supplied observations rather than fully autonomous vulnerability discovery.",
+        "Business logic observations use an in-process Flask test client instead of the production HTTP client.",
+        "Rate limiting, transaction security and workflow observations use controlled offline simulations.",
+        "The dataset does not cover every possible insecure design vulnerability.",
+        "Mandatory-step detection is covered by dedicated tests but is not separately represented in dataset version 1.0.",
+        "Potential findings require further validation.",
+        "No Violation Observed does not establish application security.",
+        "Not Tested indicates insufficient evidence or context.",
+        "Precision, recall and accuracy are conditional on classified determinate scenarios.",
+        "Synthetic laboratory results do not establish real-world vulnerability detection accuracy."
+    ]
+}
